@@ -18,7 +18,7 @@ div
    /* display: inline-block;*/
     float: left;
 }
-.clear
+.clr
 {
     clear: left;/*or say both*/
 }
