@@ -1,0 +1,38 @@
+body
+{
+    font-family: 'Segoe UI light';
+}   
+span
+{
+    color: #09c;
+    font-size: 80px;
+  }
+h1
+{
+    text-align: center;
+}
+div
+{
+    text-align: center;
+    width:33.3333%; /*divid the screen into three divs so div over3*/
+   /* display: inline-block;*/
+    float: left;
+}
+.clear
+{
+    clear: left;/*or say both*/
+}
+img
+{
+   width: 100%;
+}
+input[type="button"]
+{
+    background-color:transparent;
+    border: 2px solid #09c;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: lighter;
+    padding: 10px 15px;
+
+}
